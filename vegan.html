@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh | Vegan Recipes</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- My custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Website header -->
+    <header class="bg-success text-white text-center py-5">
+        <div class="container">
+            <h1 class="main-title">Fresh</h1>
+            <p class="lead mb-0">Healthy choices for every dietary need.</p>
+        </div>
+    </header>
+
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="Images/fresh-logo.png" alt="Fresh Healthy Habits logo" width="55" height="55" class="me-2">
+                <span>Fresh</span>
+            </a>
+
+            <!-- Mobile menu button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="halal.html">Halal Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gym.html">Gym Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="vegan.html">Vegan Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="allergy.html">Allergy Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact and Share</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main page content -->
+    <main class="container my-5">
+        <!-- Intro section -->
+        <section class="text-center mb-5">
+            <h2>Vegan Recipes</h2>
+            <p>Healthy flavourful vegan meals for every occasion.</p>
+        </section>
+
+        <!-- Recipe cards section -->
+        <section class="row g-4">
+
+            <!-- Recipe card 1 -->
+            <div class="col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/vegan-thai-chickpea-curry.jpg" class="card-img-top" alt="Vegan chickpea curry with rice">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Chickpea Curry</h3>
+                        <p class="card-text">A filling vegan meal packed with protein and fibre.</p>
+                        <h4 class="h6">Ingredients</h4>
+                        <ul>
+                            <li>Chickpeas</li>
+                            <li>Tomato sauce</li>
+                            <li>Onion</li>
+                            <li>Garlic</li>
+                            <li>Rice</li>
+                        </ul>
+                        <h4 class="h6">Method</h4>
+                        <p>Cook the onion and garlic, add tomato sauce and chickpeas, simmer well, then serve with rice.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Recipe card 2 -->
+            <div class="col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/veggie-rice-bowls-hero.jpg" class="card-img-top" alt="Vegan burrito bowl">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Vegan Burrito Bowl</h3>
+                        <p class="card-text">A colourful meal with rice, beans, and fresh vegetables.</p>
+                        <h4 class="h6">Ingredients</h4>
+                        <ul>
+                            <li>Rice</li>
+                            <li>Black beans</li>
+                            <li>Sweetcorn</li>
+                            <li>Avocado</li>
+                            <li>Tomatoes</li>
+                        </ul>
+                        <h4 class="h6">Method</h4>
+                        <p>Cook the rice, prepare the vegetables, heat the beans, then layer everything in a bowl.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Recipe card 3 -->
+            <div class="col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/Vegan-Chow-Mein-Close-Up.jpg" class="card-img-top" alt="Vegan noodles with vegetables">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Vegan Noodles</h3>
+                        <p class="card-text">A quick plant-based noodle dish for busy days.</p>
+                        <h4 class="h6">Ingredients</h4>
+                        <ul>
+                            <li>Noodles</li>
+                            <li>Peanut butter</li>
+                            <li>Soy sauce</li>
+                            <li>Carrots</li>
+                            <li>Peppers</li>
+                        </ul>
+                        <h4 class="h6">Method</h4>
+                        <p>Cook the noodles, mix the peanut butter and soy sauce, stir fry the vegetables, then combine everything together.</p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 Fresh | Healthy recipes for better living</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- My custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
